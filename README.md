@@ -4,7 +4,11 @@ Professional live production, AV, and technical support website.
 
 ## 🌐 Live site
 
-The project is deployed with Vercel. The GitHub repository is the source of the website.\n\n[![Visit ECHO Productions](https://img.shields.io/badge/Visit-ECHO%20Productions-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://echoproductions.runs-at.dev/)\n\n**Live website:** https://echoproductions.runs-at.dev/
+The project is deployed with Vercel. The GitHub repository is the source of the website.
+
+[![Visit ECHO Productions](https://img.shields.io/badge/Visit-ECHO%20Productions-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://www.echoproductions.cc/)
+
+**Live website:** https://www.echoproductions.cc/
 
 ## Features
 
@@ -93,15 +97,15 @@ app/
 ├── contact/           # Contact
 ├── help/              # Echo Tech Assist
 ├── portfolio/         # Portfolio
-├── pricing/           # Pricing
-├── quote/             # Quote request
-├── resources/         # Production Resources
-├── services/          # Services
-├── globals.css        # Global styles
-└── page.tsx           # Homepage
+├── pricing/            # Pricing
+├── quote/              # Quote request
+├── resources/          # Production Resources
+├── services/           # Services
+├── globals.css         # Global styles
+└── page.tsx            # Homepage
 
 public/
-└── photos/            # Production photos
+└── photos/             # Production photos
 ```
 
 ## Production photos
