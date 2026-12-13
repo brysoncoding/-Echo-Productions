@@ -16,14 +16,14 @@ export default function Home(){
 
     <section className="hero">
       <div className="heroGlow"/>
-      <p className="eyebrow">LIVE PRODUCTION • AUDIO • AV</p>
-      <h1>Technical production <span>for moments that matter.</span></h1>
-      <p className="heroText">Echo Productions provides live audio, video, lighting, streaming, and technical support for churches, events, and creators.</p>
+      <p className="eyebrow">LIVE PRODUCTION  /  AUDIO  /  VIDEO  /  LIGHTING</p>
+      <h1>Technical production <span>built for the moments that matter.</span></h1>
+      <p className="heroText">Live audio, video, lighting, streaming, and technical support—engineered to help churches, events, and creators deliver with confidence.</p>
       <div className="actions"><a href="/quote" className="primaryButton">Request a quote <span>→</span></a><a href="/services" className="secondaryButton">Explore services</a></div>
     </section>
 
     <section className="section">
-      <p className="eyebrow">SERVICES</p>
+      <p className="eyebrow">WHAT WE DO</p>
       <h2>Production support built around your event.</h2>
       <div className="grid">{services.map(([title,desc],i)=><article className="card" key={title}><div className="cardIcon">0{i+1}</div><h3>{title}</h3><p>{desc}</p></article>)}</div>
       <a className="textLink" href="/services">See all services →</a>
@@ -32,7 +32,7 @@ export default function Home(){
     <section className="section"><p className="eyebrow">PACKAGES</p><h2>Need production support?</h2><p className="heroText">Explore flexible service packages or request a custom quote for your event.</p><div className="actions"><a href="/pricing" className="primaryButton">View pricing →</a><a href="/quote" className="secondaryButton">Request a quote</a></div></section><section className="statement"><p>From setup to showtime, the goal is simple: make the technology work so the moment can happen.</p></section>
 
     <section className="section workSection">
-      <p className="eyebrow">SELECTED WORK</p>
+      <p className="eyebrow">BUILT BEHIND THE SHOW</p>
       <h2>What Echo Productions is built to support.</h2>
       <p className="heroText">Real production work, technical systems, and event support—organized into the areas where Echo Productions can make a difference.</p>
 
