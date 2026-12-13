@@ -30,7 +30,7 @@ PROGRAMMING MODE:
 
 function clearlyOutOfScope(q:string){
  const lower=q.toLowerCase();
- const unrelated=/\\b(pizza|recipe|dating|relationship|love advice|celebrity gossip|sports scores|politics|weather forecast|homework|math problem|movie review|song lyrics|vacation itinerary)\\b/i;
+ const unrelated=/\b(pizza|recipe|dating|relationship|love advice|celebrity gossip|sports scores|politics|weather forecast|homework|math problem|movie review|song lyrics|vacation itinerary)\b/i;
  return unrelated.test(lower)&&!allowed.test(lower);
 }
 
